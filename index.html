@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>عالم البرمجة — سوفتوير لجميع الأجهزة</title>
+  <style>
+    :root{--accent:#0b74de;--bg:#f7f9fc;--card:#ffffff;--text:#0b0b0b}
+    *{box-sizing:border-box;font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans Arabic','Helvetica Neue',Arial}
+    body{margin:0;background:var(--bg);color:var(--text);line-height:1.5}
+    header {background: linear-gradient(135deg, #0b74de, #066bb0);color: #fff;padding: 60px 16px;
+      background-image: url('https://images.unsplash.com/photo-1581091215360-4b2f9d0f5d5c?auto=format&fit=crop&w=1950&q=80');
+      background-size: cover;background-position: center;background-repeat: no-repeat;position: relative;overflow: hidden;}
+    header::after {content: '';position: absolute;top: 0; left: 0; right: 0; bottom: 0;background: rgba(11, 116, 222, 0.6);}
+    .container{max-width:1100px;margin:0 auto;padding:20px;position:relative; z-index:1}
+    .brand{display:flex;gap:16px;align-items:center;position:relative}
+    .logo{width:64px;height:64px;border-radius:10px;background:#fff;color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700}
+    h1{margin:0;font-size:28px;animation: fadeInMove 2s ease-in-out infinite alternate}
+    p.lead{opacity:.95;margin-top:6px;font-size:18px}
+    @keyframes fadeInMove {0% {opacity:0.7; transform: translateY(0px);}50% {opacity:1; transform: translateY(-8px);}100% {opacity:0.7; transform: translateY(0px);}}
+    main{padding:26px 0}
+    .grid{display:grid;grid-template-columns:1fr;gap:18px}
+    @media(min-width:800px){.grid{grid-template-columns:2fr 1fr}}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(11,19,40,0.06)}
+    .service{display:flex;align-items:flex-start;gap:12px;margin-bottom:12px;position:relative;transition: transform 0.3s ease;}
+    .service:hover{transform: translateY(-5px)}
+    .service .icon{width:54px;height:54;border-radius:10px;background:#f1f6fb;display:flex;align-items:center;justify-content:center;font-weight:700;transition: transform 0.3s ease;}
+    .service:hover .icon{transform: rotate(15deg) scale(1.1);}
+    .price{font-weight:800;color:var(--accent)}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn.primary{background:var(--accent);color:white}
+    .btn.ghost{border:1px solid #d7e7fb;background:transparent;color:var(--accent)}
+    .sidebar .contact-list{display:flex;flex-direction:column;gap:8px}
+    .contact-item{display:flex;gap:8px;align-items:center}
+    .muted{color:#556077;font-size:14px}
+    footer{text-align:center;padding:18px 0;color:#556077;font-size:14px}
+    .stars{direction:ltr}
+    .map-placeholder{height:200px;background:#e9eef7;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#5b6f8f}
+    .testimony{border-left:3px solid #e6eefb;padding:12px 16px;border-radius:8px;background:#fbfdff}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo">ع</div>
+        <div>
+          <h1>عالم البرمجة — سوفتوير لجميع الأجهزة</h1>
+          <p class="lead">حلول سوفتوير احترافية وفك حسابات وترجيع إيميات بأمان وسرعة.</p>
+          <p class="lead">للتواصل: 0996315397</p>
+          <p class="lead">الموقع: حمص الزهراء</p>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <div class="grid">
+      <section>
+        <div class="card">
+          <h2>خدماتنا</h2>
+          <p class="muted">نقدّم باقة خدمات متخصصة لجميع أنواع الأجهزة — مصممة لتلبية احتياجات الصيانة، فك الحسابات، وترجيع الإيميات.</p>
+          <div class="service">
+            <div class="icon">S1</div>
+            <div>
+              <h3>سوفتوير لأجهزة كاملة</h3>
+              <p class="muted">تثبيت سوفتوير متكامل للأجهزة، تحديثات نظام، وتصليح مشاكل النظام والبرمجيات.</p>
+              <div class="price">السعر: 30,000</div>
+            </div>
+          </div>
+          <div class="service">
+            <div class="icon">S2</div>
+            <div>
+              <h3>فك حسابات Google</h3>
+              <p class="muted">خدمة فك حسابات جوجل للأجهزة المغلقة (FRP / Google lock). ننجز العمل مع الحفاظ على بيانات الجهاز عندما يكون ذلك ممكنًا.</p>
+              <ul class="muted">
+                <li>أجهزة Xiami — السعر: 30,000</li>
+                <li>أجهزة Samsung — السعر: 50,000</li>
+              </ul>
+            </div>
+          </div>
+          <div class="service">
+            <div class="icon">S3</div>
+            <div>
+              <h3>ترجيع إيميات (IMEI Restoration)</h3>
+              <p class="muted">ترجيع واصلاح الإيميات للأجهزة المتعطلة أو المعدلة. تتم العملية بعناية ومهنية.</p>
+              <div class="price">السعر: 30,000</div>
+            </div>
+          </div>
+          <div class="cta">
+            <a class="btn primary" href="#contact">تواصل معنا الآن</a>
+            <a class="btn ghost" href="#pricing">عرض الباقات والأسعار</a>
+          </div>
+        </div>
+      </section>
+      <aside class="sidebar">
+        <div class="card">
+          <h2>تواصل معنا</h2>
+          <p class="muted">للطلب أو الاستفسار: 0996315397</p>
+          <p class="muted">الموقع: حمص الزهراء</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
